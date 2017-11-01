@@ -5,6 +5,7 @@
 #### Login Manager
 - [views usage guide](https://github.com/ranji1221/lemcloud/wiki)
 - [controller usage guide](https://github.com/ranji1221/lemcloud/wiki)
+--------------------
 #### Authorized Manager
 - [views usage guide](https://github.com/ranji1221/lemcloud/wiki)
 - [controller usage guide](https://github.com/ranji1221/lemcloud/wiki)
